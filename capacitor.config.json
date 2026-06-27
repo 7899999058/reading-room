@@ -1,0 +1,8 @@
+{
+  "appId": "com.readingroom.app",
+  "appName": "The Reading Room",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#140b04"
+  }
+}

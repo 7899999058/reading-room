@@ -1,0 +1,13 @@
+{
+  "name": "the-reading-room",
+  "version": "1.0.0",
+  "description": "A matte old-book reader with finger-swipe page turns.",
+  "scripts": {
+    "copy-to-www": "node -e \"const fs=require('fs');fs.mkdirSync('www',{recursive:true});['index.html','books.js','manifest.json','sw.js','icon-192.png','icon-512.png','cover_tide.jpg','fig_orchard.png'].forEach(f=>{try{fs.copyFileSync(f,'www/'+f)}catch(e){console.warn('skip',f)}});console.log('copied to www/')\""
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.0",
+    "@capacitor/core": "^6.1.0",
+    "@capacitor/android": "^6.1.0"
+  }
+}
